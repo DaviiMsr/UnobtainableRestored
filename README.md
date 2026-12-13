@@ -1,6 +1,7 @@
 # UnobtainableRestored
 
 **Disclaimer**
+
 I'm not very comfortable with GitHub, so I'm going to use it my own way. Since I don't know how to update files, I'll stick to the method of deleting everything and re-uploading all the new updated files. That's just how I use GitHub, and it's simpler for me.
 
 Note: The scripts are barely documented and currently contain little to no comments. Most of the items were created using the [Example Mod](https://github.com/tModLoader/tModLoader/tree/1.4.4/ExampleMod) as a base/reference.
