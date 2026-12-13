@@ -1,0 +1,58 @@
+//---- v1.1 ----//
+I'm sick so development is on pause.
+
+Added:
+    Weapons:
+        - Etherian Javelin
+        - Boring Bow
+    Accessories:
+        - Kobold Dynamite Backpack
+    Vanity:
+        - 'Fake' Ogre Mask (see: https://terraria.wiki.gg/wiki/Ogre_Mask_(unobtainable))
+        - Goblin Mask
+        - Goblin Bomber Cap
+    Consumables:
+        - Lunatic Cultist Treasure Bag (the only change is that it drops 50 Gold coins instead of 25)
+
+Fixes:
+    - Phasic Warp Ejector now has a crafting recipe
+    - Nerfed Phasic Warp Ejector's damage
+    - Fixed the lag caused by Phasic's projectiles
+
+To do:
+    - Fix issues with the Boring Bow (reforges for 1 copper, HoldoutOffset needs to be adjusted)
+    - Keep adding stuff from https://terraria.wiki.gg/wiki/Unobtainable_features
+
+
+
+
+
+
+//---- v1.0 ----//
+This mod consists of reimplementing Terraria's forgotten/unobtainable (removed or other) features back into the game.
+I made this mainly for fun, so a lot of bugs, errors, and inconsistencies may happen.
+
+Added:
+    Tools:
+        - Solar Flare Hammer, Chainsaw, and Axe
+        - Nebula Hammer, Chainsaw, and Axe
+        - Vortex Hammer, Chainsaw, and Axe
+        - Stardust Hammer, Chainsaw, and Axe
+    Weapons:
+        - Bejeweled Staff
+        - First Fractal (or atleast an attempt of it)
+        - Skull Bow
+        - Phasic Warp Ejector
+    Accessories:
+        - Enchanted Timer
+        - Razortip
+
+Fixes:
+    - Reworked all homing projectiles
+    - Reworked Enchanted Timer so it no longer crashes the game
+    - Fixed Phasic Warp Ejector crashing the game
+
+To do:
+    - Keep adding stuff from https://terraria.wiki.gg/wiki/Unobtainable_features
+    - Maybe nerf Phasic Warp Ejector's projectiles / damage
+    - Fix the lag caused by Phasic Warp Ejector's projectiles

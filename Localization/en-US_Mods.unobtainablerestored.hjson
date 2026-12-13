@@ -1,0 +1,68 @@
+Items: {
+	SolarFlareHammer: {
+		Tooltip: ""
+		DisplayName: Solar Flare Hammer
+	}
+
+	VortexHammer: {
+		Tooltip: ""
+		DisplayName: Vortex Hammer
+	}
+
+	StardustHammer: {
+		Tooltip: ""
+		DisplayName: Stardust Hammer
+	}
+
+	NebulaHammer: {
+		Tooltip: ""
+		DisplayName: Nebula Hammer
+	}
+
+	SolarFlareChainsaw: {
+		DisplayName: Solar Flare Chainsaw
+		Tooltip: ""
+	}
+
+	NebulaChainsaw: {
+		DisplayName: Nebula Chainsaw
+		Tooltip: ""
+	}
+
+	StardustChainsaw: {
+		DisplayName: Stardust Chainsaw
+		Tooltip: ""
+	}
+
+	VortexChainsaw: {
+		DisplayName: Vortex Chainsaw
+		Tooltip: ""
+	}
+
+	NebulaAxe: {
+		DisplayName: Nebula Axe
+		Tooltip: ""
+	}
+
+	SolarFlareAxe: {
+		DisplayName: Solar Flare Axe
+		Tooltip: ""
+	}
+
+	StardustAxe: {
+		DisplayName: Stardust Axe
+		Tooltip: ""
+	}
+
+	VortexAxe: {
+		DisplayName: Vortex Axe
+		Tooltip: ""
+	}
+}
+
+Projectiles: {
+	SolarFlareChainsawProjectile.DisplayName: Solar Flare Chainsaw Projectile
+	NebulaChainsawProjectile.DisplayName: Nebula Chainsaw Projectile
+	StardustChainsawProjectile.DisplayName: Stardust Chainsaw Projectile
+	VortexChainsawProjectile.DisplayName: Vortex Chainsaw Projectile
+}

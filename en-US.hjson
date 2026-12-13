@@ -1,0 +1,158 @@
+Mods: {
+	UnobtainableRestored: {
+		Items: {
+			NebulaAxe: {
+				DisplayName: Nebula Axe
+				Tooltip: ""
+			}
+
+			NebulaChainsaw: {
+				DisplayName: Nebula Chainsaw
+				Tooltip: ""
+			}
+
+			NebulaHammer: {
+				DisplayName: Nebula Hammer
+				Tooltip: ""
+			}
+
+			SolarFlareAxe: {
+				DisplayName: Solar Flare Axe
+				Tooltip: ""
+			}
+
+			SolarFlareChainsaw: {
+				DisplayName: Solar Flare Chainsaw
+				Tooltip: ""
+			}
+
+			SolarFlareHammer: {
+				DisplayName: Solar Flare Hammer
+				Tooltip: ""
+			}
+
+			StardustAxe: {
+				DisplayName: Stardust Axe
+				Tooltip: ""
+			}
+
+			StardustChainsaw: {
+				DisplayName: Stardust Chainsaw
+				Tooltip: ""
+			}
+
+			StardustHammer: {
+				DisplayName: Stardust Hammer
+				Tooltip: ""
+			}
+
+			VortexAxe: {
+				DisplayName: Vortex Axe
+				Tooltip: ""
+			}
+
+			VortexChainsaw: {
+				DisplayName: Vortex Chainsaw
+				Tooltip: ""
+			}
+
+			VortexHammer: {
+				DisplayName: Vortex Hammer
+				Tooltip: ""
+			}
+
+			BejeweledStaff: {
+				DisplayName: Bejeweled Staff
+				Tooltip: Draws upon the power of many gems
+			}
+
+			TheFirstFractal: {
+				DisplayName: The First Fractal
+				Tooltip: ""
+			}
+
+			SkullBow: {
+				DisplayName: Skull Bow
+				Tooltip: Turns Bone Arrows into Marrow arrows that don't shatter
+			}
+
+			EnchantedTimer: {
+				DisplayName: Enchanted Timer
+				Tooltip: Periodically guarantees a critical strike
+			}
+
+			RazorTip: {
+				DisplayName: Razortip
+				Tooltip:
+					'''
+					8% increased ranged critical strike chance
+					Increases arrow damage by 1
+					'''
+			}
+
+			PhasicWarpEjector: {
+				DisplayName: Phasic Warp Ejector
+				Tooltip:
+					'''
+					Shoots a burst of homing energy discs
+					Inflicts confusion
+					'''
+			}
+
+			FakeOgreMask: {
+				DisplayName: Fake Ogre Mask
+				Tooltip: "'Great if you didn't get the real one.'"
+			}
+
+			LunaticCultistBag: {
+				DisplayName: Treasure Bag (Lunatic Cultist)
+				Tooltip: Right Click to open
+			}
+
+			GoblinMask: {
+				DisplayName: Goblin Mask
+				Tooltip: "'Don't let the Goblin Tinkerer know about this one.'"
+			}
+
+			GoblinBomberCap: {
+				DisplayName: Goblin Bomber Cap
+				Tooltip: "'The Demolitionist must love this.'"
+			}
+
+			EtherianJavelin: {
+				DisplayName: Etherian Javelin
+				Tooltip: ""
+			}
+
+			KoboldDynamiteBackpack: {
+				DisplayName: Kobold Dynamite Backpack
+				Tooltip: Causes a massive explosion upon death
+			}
+
+			BoringBow: {
+				DisplayName: Boring Bow
+				Tooltip:
+					'''
+					Fires a volley of arrows, lasers, and homing sharks
+					'Rule the ocean from above'
+					'''
+			}
+		}
+
+		Projectiles: {
+			NebulaChainsawProjectile.DisplayName: Nebula Chainsaw Projectile
+			SolarFlareChainsawProjectile.DisplayName: Solar Flare Chainsaw Projectile
+			SparklingBall.DisplayName: Sparkling Ball
+			StardustChainsawProjectile.DisplayName: Stardust Chainsaw Projectile
+			VortexChainsawProjectile.DisplayName: Vortex Chainsaw Projectile
+			DiamondBoltProjectile.DisplayName: Diamond Bolt Projectile
+			FirstFractalProjectile.DisplayName: First Fractal Projectile
+			PhasicWarpDiscProjectile.DisplayName: Phasic Warp Disc Projectile
+			EtherianJavelinProjectile.DisplayName: Etherian Javelin Projectile
+			KoboldBackpackExplosionProjectile.DisplayName: Kobold Backpack Explosion Projectile
+			BoringArrowProjectile.DisplayName: Boring Arrow Projectile
+			BoringSharkProjectile.DisplayName: Boring Shark Projectile
+			BoringLaserProjectile.DisplayName: Boring Laser Projectile
+		}
+	}
+}
