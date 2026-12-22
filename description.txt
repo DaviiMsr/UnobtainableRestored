@@ -5,3 +5,5 @@ This mod is a passion project made mainly for fun. Because these items were neve
 
 
 I hope to read feedbacks and bug reports...
+
+This mod is open source and can be found at : https://github.com/DaviiMsr/UnobtainableRestored
