@@ -1,3 +1,35 @@
+//---- v1.2 ----//
+Added:
+    Weapons:
+        - The Imploder (0.8% drop chance from : Martian Drone, Tesla Turret and Martian Walker)
+        - Icemourne
+        - Scythe
+        - Soul Scythe
+        - True Zapinator (1/80 chance of being dropped by Plantera no matter the difficulty)
+    Consumables:
+        - Ogre Treasure Bag
+        - Dark Mage Treasure Bag
+        - Apple pie slice
+        - Lesser Restoration Potion
+        
+Fixes / Changes:
+    - Nerfed (Again) Phasic Warp Ejector's damage 77 -> 58 and mana cost 4 -> 6
+    - Fixed Boring Bow reforge cost and HoldoutOffset
+    - Boring Bow now requires Chlorophyte Bar instead of Shroomite Bar
+    - Renamed "The First Fractal" to "First Fractal"
+
+To do:
+    - Keep adding stuff from https://terraria.wiki.gg/wiki/Unobtainable_features
+
+
+
+
+
+
+
+
+
+
 //---- v1.1 ----//
 I'm sick so development is on pause.
 
@@ -16,12 +48,17 @@ Added:
 
 Fixes:
     - Phasic Warp Ejector now has a crafting recipe
-    - Nerfed Phasic Warp Ejector's damage
+    - Nerfed Phasic Warp Ejector's damage 110 -> 77
     - Fixed the lag caused by Phasic's projectiles
 
 To do:
     - Fix issues with the Boring Bow (reforges for 1 copper, HoldoutOffset needs to be adjusted)
     - Keep adding stuff from https://terraria.wiki.gg/wiki/Unobtainable_features
+
+
+
+
+
 
 
 
