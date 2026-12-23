@@ -1,0 +1,243 @@
+Mods: {
+	UnobtainableRestored: {
+		Items: {
+			NebulaAxe: {
+				DisplayName: Nebula Axe
+				Tooltip: ""
+			}
+
+			NebulaChainsaw: {
+				DisplayName: Nebula Chainsaw
+				Tooltip: ""
+			}
+
+			NebulaHammer: {
+				DisplayName: Nebula Hammer
+				Tooltip: ""
+			}
+
+			SolarFlareAxe: {
+				DisplayName: Solar Flare Axe
+				Tooltip: ""
+			}
+
+			SolarFlareChainsaw: {
+				DisplayName: Solar Flare Chainsaw
+				Tooltip: ""
+			}
+
+			SolarFlareHammer: {
+				DisplayName: Solar Flare Hammer
+				Tooltip: ""
+			}
+
+			StardustAxe: {
+				DisplayName: Stardust Axe
+				Tooltip: ""
+			}
+
+			StardustChainsaw: {
+				DisplayName: Stardust Chainsaw
+				Tooltip: ""
+			}
+
+			StardustHammer: {
+				DisplayName: Stardust Hammer
+				Tooltip: ""
+			}
+
+			VortexAxe: {
+				DisplayName: Vortex Axe
+				Tooltip: ""
+			}
+
+			VortexChainsaw: {
+				DisplayName: Vortex Chainsaw
+				Tooltip: ""
+			}
+
+			VortexHammer: {
+				DisplayName: Vortex Hammer
+				Tooltip: ""
+			}
+
+			BejeweledStaff: {
+				DisplayName: Bejeweled Staff
+				Tooltip: Draws upon the power of many gems
+			}
+
+			TheFirstFractal: {
+				DisplayName: First Fractal
+				Tooltip: ""
+			}
+
+			SkullBow: {
+				DisplayName: Skull Bow
+				Tooltip: Turns Bone Arrows into Marrow arrows that don't shatter
+			}
+
+			EnchantedTimer: {
+				DisplayName: Enchanted Timer
+				Tooltip: Periodically guarantees a critical strike
+			}
+
+			RazorTip: {
+				DisplayName: Razortip
+				Tooltip:
+					'''
+					8% increased ranged critical strike chance
+					Increases arrow damage by 1
+					'''
+			}
+
+			PhasicWarpEjector: {
+				DisplayName: Phasic Warp Ejector
+				Tooltip:
+					'''
+					Shoots a burst of homing energy discs
+					Inflicts confusion
+					'''
+			}
+
+			FakeOgreMask: {
+				DisplayName: Fake Ogre Mask
+				Tooltip: "'Great if you didn't get the real one.'"
+			}
+
+			LunaticCultistBag: {
+				DisplayName: Treasure Bag (Lunatic Cultist)
+				Tooltip: Right Click to open
+			}
+
+			GoblinMask: {
+				DisplayName: Goblin Mask
+				Tooltip: "'Don't let the Goblin Tinkerer know about this one.'"
+			}
+
+			GoblinBomberCap: {
+				DisplayName: Goblin Bomber Cap
+				Tooltip: "'The Demolitionist must love this.'"
+			}
+
+			EtherianJavelin: {
+				DisplayName: Etherian Javelin
+				Tooltip: ""
+			}
+
+			KoboldDynamiteBackpack: {
+				DisplayName: Kobold Dynamite Backpack
+				Tooltip: Causes a massive explosion upon death
+			}
+
+			BoringBow: {
+				DisplayName: Boring Bow
+				Tooltip:
+					'''
+					Fires a volley of arrows, lasers, and homing sharks
+					'Rule the ocean from above'
+					'''
+			}
+
+			OgreBag: {
+				DisplayName: Treasure Bag (Ogre)
+				Tooltip: Right Click to open
+			}
+
+			DarkMageBag: {
+				DisplayName: Treasure Bag (Dark Mage)
+				Tooltip: Right Click to open
+			}
+
+			ApplePieSlice: {
+				DisplayName: Apple Pie Slice
+				Tooltip: "'Mmmm... pie.'"
+			}
+
+			TheImploder: {
+				DisplayName: The Imploder
+				Tooltip:
+					'''
+					'How do you have this?'
+					Fires a deafening sonic wave that implodes enemies on impact
+					Inflicts confusion and briefly stuns enemies
+					Ignores 25 points of enemy Defense
+					'''
+			}
+
+			Icemourne: {
+				DisplayName: Icemourne
+				Tooltip:
+					'''
+					Inflicts frostburn
+					Has a chance to inflict frostbite         
+					'''
+			}
+
+			Scythe: {
+				DisplayName: Scythe
+				Tooltip:
+					'''
+					Inflicts shadowflame and steals life on hit
+					Has a chance to launch a scythe that heals you
+					'''
+			}
+
+			SoulScythe: {
+				DisplayName: Soul Scythe
+				Tooltip:
+					'''
+					Fires homing shadowflame projectiles
+					Steals life and ignores 10 points of enemy Defense
+					Right Click to throw
+					'''
+			}
+
+			TrueZapinator: {
+				DisplayName: True Zapinator
+				Tooltip:
+					'''
+					Inflicts Spored
+					Ignores 15 points of enemy Defense
+					'It is not broken anymore'
+					'''
+			}
+
+			LesserRestorationPotion: {
+				DisplayName: Lesser Restoration Potion
+				Tooltip: Reduced potion cooldown
+			}
+		}
+
+		Projectiles: {
+			NebulaChainsawProjectile.DisplayName: Nebula Chainsaw Projectile
+			SolarFlareChainsawProjectile.DisplayName: Solar Flare Chainsaw Projectile
+			SparklingBall.DisplayName: Sparkling Ball
+			StardustChainsawProjectile.DisplayName: Stardust Chainsaw Projectile
+			VortexChainsawProjectile.DisplayName: Vortex Chainsaw Projectile
+			DiamondBoltProjectile.DisplayName: Diamond Bolt Projectile
+			FirstFractalProjectile.DisplayName: First Fractal Projectile
+			PhasicWarpDiscProjectile.DisplayName: Phasic Warp Disc Projectile
+			EtherianJavelinProjectile.DisplayName: Etherian Javelin Projectile
+			KoboldBackpackExplosionProjectile.DisplayName: Kobold Backpack Explosion Projectile
+			BoringArrowProjectile.DisplayName: Boring Arrow Projectile
+			BoringSharkProjectile.DisplayName: Boring Shark Projectile
+			BoringLaserProjectile.DisplayName: Boring Laser Projectile
+			ImploderProjectile.DisplayName: Imploder Projectile
+			ScytheProjectile.DisplayName: Scythe Projectile
+			SoulScytheProjectile.DisplayName: Soul Scythe Projectile
+			SoulScytheBoomrangProjectile.DisplayName: Soul Scythe Boomrang Projectile
+		}
+
+		Buffs: {
+			StunnedDebuff: {
+				Description: Mods.UnobtainableRestored.Buffs.StunnedDebuff.Description
+				DisplayName: Stunned Debuff
+			}
+
+			ZapSporedDebuff: {
+				DisplayName: Zap Spored Debuff
+				Description: Mods.UnobtainableRestored.Buffs.ZapSporedDebuff.Description
+			}
+		}
+	}
+}
