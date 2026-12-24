@@ -1,5 +1,11 @@
 # UnobtainableRestored
 
+> [!CAUTION]
+> **MOD DISCONTINUED AND DELETED FROM THE WORKSHOP**
+> 
+> This tModLoader mod is no longer being updated and has been removed from the Steam Workshop.
+> However, since it is open-source, all files will remain available here if anyone wants to view, fork, or reuse them.
+
 **Disclaimer**
 
 I'm not very comfortable with GitHub, so I'm going to use it my own way. Since I don't know how to update files, I'll stick to the method of deleting everything and re-uploading all the new updated files. That's just how I use GitHub, and it's simpler for me.
